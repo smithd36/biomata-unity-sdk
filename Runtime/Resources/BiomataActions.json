@@ -1,0 +1,162 @@
+{
+  "version": "1",
+  "actions": [
+    {
+      "name": "idle",
+      "description": "Do nothing this tick. Rest or wait in place.",
+      "parameters": {},
+      "required_capabilities": [],
+      "execution_hint": "engine"
+    },
+    {
+      "name": "move",
+      "description": "Move toward a destination or in a direction.",
+      "parameters": {
+        "destination": "str",
+        "speed": "float?"
+      },
+      "required_capabilities": [],
+      "execution_hint": "host"
+    },
+    {
+      "name": "speak",
+      "description": "Say something aloud — to a nearby agent, a group, or the world.",
+      "parameters": {
+        "message": "str",
+        "target": "str?"
+      },
+      "required_capabilities": [],
+      "execution_hint": "hybrid"
+    },
+    {
+      "name": "interact",
+      "description": "Interact with a nearby object or agent.",
+      "parameters": {
+        "target": "str",
+        "interaction_type": "str?"
+      },
+      "required_capabilities": [],
+      "execution_hint": "hybrid"
+    },
+    {
+      "name": "patrol",
+      "description": "Move to a named waypoint on the patrol route.",
+      "parameters": {
+        "waypoint": "str"
+      },
+      "required_capabilities": [
+        "guard",
+        "patrol"
+      ],
+      "execution_hint": "host"
+    },
+    {
+      "name": "alert",
+      "description": "Raise an alarm about a nearby threat.",
+      "parameters": {
+        "target": "str",
+        "threat_level": "int?"
+      },
+      "required_capabilities": [
+        "authority",
+        "guard"
+      ],
+      "execution_hint": "hybrid"
+    },
+    {
+      "name": "detain",
+      "description": "Attempt to detain a suspicious target agent.",
+      "parameters": {
+        "target": "str",
+        "reason": "str?"
+      },
+      "required_capabilities": [
+        "authority"
+      ],
+      "execution_hint": "hybrid"
+    },
+    {
+      "name": "trade",
+      "description": "Offer or accept a trade with a nearby agent.",
+      "parameters": {
+        "target": "str",
+        "offer": "str",
+        "request": "str?"
+      },
+      "required_capabilities": [
+        "merchant",
+        "trade"
+      ],
+      "execution_hint": "hybrid"
+    },
+    {
+      "name": "greet",
+      "description": "Greet a nearby agent to build social rapport.",
+      "parameters": {
+        "target": "str"
+      },
+      "required_capabilities": [
+        "social"
+      ],
+      "execution_hint": "hybrid"
+    },
+    {
+      "name": "follow",
+      "description": "Follow a target agent across the scene.",
+      "parameters": {
+        "target": "str"
+      },
+      "required_capabilities": [
+        "social"
+      ],
+      "execution_hint": "host"
+    },
+    {
+      "name": "eat",
+      "description": "Consume a nearby food item to restore energy.",
+      "parameters": {
+        "target": "str"
+      },
+      "required_capabilities": [
+        "survival"
+      ],
+      "execution_hint": "hybrid"
+    },
+    {
+      "name": "work",
+      "description": "Work at a nearby workstation such as the workbench to build or maintain the colony.",
+      "parameters": {
+        "target": "str?"
+      },
+      "required_capabilities": [],
+      "execution_hint": "hybrid"
+    },
+    {
+      "name": "sleep",
+      "description": "Sleep in a nearby bed to recover energy.",
+      "parameters": {
+        "target": "str?"
+      },
+      "required_capabilities": [],
+      "execution_hint": "hybrid"
+    },
+    {
+      "name": "warm",
+      "description": "Warm up and socialise at a nearby campfire.",
+      "parameters": {
+        "target": "str?"
+      },
+      "required_capabilities": [],
+      "execution_hint": "hybrid"
+    },
+    {
+      "name": "rest",
+      "description": "Rest in a nearby shelter such as a tent to recover.",
+      "parameters": {
+        "target": "str?"
+      },
+      "required_capabilities": [],
+      "execution_hint": "hybrid"
+    }
+  ]
+}

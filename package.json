@@ -1,0 +1,42 @@
+{
+  "name": "com.biomata.sdk",
+  "version": "0.5.0",
+  "displayName": "Biomata Simulation SDK",
+  "description": "Client SDK for driving biomata-engine autonomous agent simulations from Unity. Default transport is JSON over WebSocket (Unity 6-friendly, works on every platform including WebGL).",
+  "unity": "6000.0",
+  "documentationUrl": "",
+  "changelogUrl": "CHANGELOG.md",
+  "licensesUrl": "",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  },
+  "keywords": [
+    "simulation",
+    "ai",
+    "npc",
+    "websocket",
+    "agents"
+  ],
+  "author": {
+    "name": "Biomata",
+    "email": "",
+    "url": ""
+  },
+  "samples": [
+    {
+      "displayName": "Smoke Test",
+      "description": "Minimal scene that verifies the SDK compiles and connects to a running biomata-engine WebSocket server (biomata-ws). Provides Connect / Health Check / Register Agent buttons and a live event log.",
+      "path": "Samples~/SmokeTest"
+    },
+    {
+      "displayName": "Patrol Demo",
+      "description": "Visual proof that Biomata drives gameplay: two NPC capsules patrol waypoint loops driven entirely by Python WaypointBrain decisions. No LLM required. Backend: biomata-ws --config examples/patrol/sim.yaml --port 8765.",
+      "path": "Samples~/PatrolDemo"
+    },
+    {
+      "displayName": "Visual Demo",
+      "description": "Two demos in one sample. VisualValidationDemo: full LLM pipeline — OllamaLLMBrain drives one cube via WebSocket. MultiAgentOrchestrationDemo: 20 white cubes moving simultaneously each driven by OllamaLLMBrain, proving concurrent multi-agent orchestration. Backend: biomata-ws --config examples/visual_demo/sim.yaml --port 8765.",
+      "path": "Samples~/VisualDemo"
+    }
+  ]
+}
